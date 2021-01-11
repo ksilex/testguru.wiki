@@ -1,2 +1,2 @@
 # TestGuru ER - диаграмма
-![](https://imgur.com/j6FcdP5)
+![](https://i.imgur.com/j6FcdP5.png)
